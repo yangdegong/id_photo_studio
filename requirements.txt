@@ -1,0 +1,9 @@
+# 证件照处理工具依赖
+# opencv-python-headless 即无 GUI 依赖的 OpenCV,功能与 opencv-python 相同,
+# 在无显示环境的 Ubuntu 服务器上也能安装运行(本项目界面由 Gradio 提供,不需要 cv2 窗口)
+gradio>=4.44,<6
+# httpx 的 SOCKS 代理支持:系统配置了 socks 代理时 gradio 需要它才能正常导入
+httpx[socks]
+numpy>=1.24
+opencv-python-headless>=4.8
+Pillow>=10.0
